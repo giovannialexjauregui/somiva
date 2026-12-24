@@ -8,7 +8,7 @@ Everything runs inside the person's home and works with the internet turned off.
 
 | Component | Job | First version |
 |---|---|---|
-| Device adapters | Read each device directly; add units, clock offset, quality flag, provenance | Python; Bluetooth LE (Hume Band, Hume Body Pod), file import for EEG |
+| Device adapters | Read each device directly; add units, clock offset, quality flag, provenance | Python; open Bluetooth health standards, plus file imports |
 | Raw store | Keep every original packet or file unchanged, with a hash and time | Files on an encrypted disk |
 | Event store | One normalized row per measurement | SQLite (`schema/sqlite.sql`) |
 | Signal store | Large time series such as EEG | EDF / BIDS-style files, Parquet |
