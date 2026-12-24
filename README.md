@@ -29,9 +29,9 @@ This repository starts with the parts that are safe to publish now: the data for
 
 ## See it work offline
 
-[![goose answers: You slept for 7 hours and 10 minutes](demo/answer.png)](demo/offline-demo.mp4)
+![The Wi-Fi is turned off, then goose answers: You slept for 7 hours and 10 minutes](demo/offline-demo.gif)
 
-[Watch the 25-second recording](demo/offline-demo.mp4). The Wi-Fi goes off, and [goose](https://github.com/aaif-goose/goose) answers "How did I sleep last night?" from an encrypted test vault, using a small AI model on the same computer. The data is made up. To run it yourself, see [`demo/README.md`](demo/README.md).
+A 25-second recording ([download the video](demo/offline-demo.mp4)). The Wi-Fi goes off, and [goose](https://github.com/aaif-goose/goose) answers "How did I sleep last night?" from an encrypted test vault, using a small AI model on the same computer. The data is made up. To run it yourself, see [`demo/README.md`](demo/README.md).
 
 ## What is open and what is separate
 
