@@ -21,24 +21,17 @@ Honest status, updated December 2026.
 | Common data schema | Draft, in this repo | `schema/` |
 | Synthetic data generator | Working, in this repo | `tools/generate_synthetic.py` |
 | Offline sleep demo: encrypted test vault, one connector, local AI in goose | Working, in this repo | [`demo/`](demo/README.md); made-up data, answered with the Wi-Fi off on December 23, 2026 |
-| Full vault, open device connectors, basic local agent | Planned | Not built yet; see the roadmap |
-| EEG adapter | Proposed | For the research year below; not part of the first open release |
+| Full vault, open device connectors, basic local agent | Planned | See the roadmap |
+| EEG adapter | Planned | See the roadmap |
 | CORE home-hub hardware | Concept | Drawings only |
 
-This repository starts with the parts that are safe to publish now: the data format, the architecture, the privacy plan, a synthetic dataset and a first offline demo.
+In this repository: the data format, the architecture, the privacy plan, a synthetic dataset and a first offline demo.
 
 ## See it work offline
 
 ![The Wi-Fi is turned off, then goose answers: You slept for 7 hours and 10 minutes](demo/offline-demo.gif)
 
 A 25-second recording ([download the video](demo/offline-demo.mp4)). The Wi-Fi goes off, and [goose](https://github.com/aaif-goose/goose) answers "How did I sleep last night?" from an encrypted test vault, using a small AI model on the same computer. The data is made up. To run it yourself, see [`demo/README.md`](demo/README.md).
-
-## What is open and what is separate
-
-- **Open, planned for this repository:** the vault, connectors for devices that use open Bluetooth health standards, file imports and a basic agent that answers simple questions offline. MIT license.
-- **Separate, not in this repository:** the Ánimo app and its device code, the finished SOMIVA home product and the wearables. These are my own products.
-
-The device connections, dashboard and offline test in the table above are work inside Ánimo. That code is not part of the first open release.
 
 ## How it works
 
@@ -83,21 +76,15 @@ This writes `examples/daily_features.csv` (one row per day, with realistic gaps)
 
 SOMIVA builds on a long tradition of open health and self-tracking tools rather than replacing them. Projects such as Gadgetbridge (using some wearables without the vendor's cloud) and OpenBCI (open EEG hardware and software) show that open, user-controlled alternatives are possible for individual devices. SOMIVA's focus is the layer above: one private, offline place that combines several kinds of body and brain data, with transparent analysis and a research method designed for a single person over time.
 
-## Roadmap for the open release
+## Roadmap
 
 1. Encrypted vault and data format, tested with the synthetic data and the network off.
 2. Connectors for open Bluetooth health standards, and file imports.
 3. A basic local agent that answers simple questions from the vault, with published test questions and scores.
 4. Outside security review, fixes, an install guide and written findings.
-
-## Proposed research year (June 2027 to May 2028)
-
-This is the plan I proposed for a research fellowship. It isn't funded or confirmed. It would build on the open release above, and no work would be paid for twice.
-
-- **Q1 (June to August 2027):** open and document device adapters, starting with devices whose terms allow it; connect them to the encrypted vault and a dashboard; privacy threat model; begin ethics and safety review.
-- **Q2 (September to November 2027):** on-device AI that explains tested statistics; one EEG headset adapter; usability and reliability tests; a first CORE / 001 alpha.
-- **Q3 (December 2027 to February 2028):** if ethics review approves, begin a 100-day feasibility pilot that runs into Q4; otherwise, tests with synthetic data and on the bench.
-- **Q4 (March to May 2028):** open reference release, methods, limitations, installation guide, synthetic dataset and a public workshop.
+5. EEG headset adapter, with usability and reliability tests.
+6. A 100-day feasibility pilot, if ethics review approves.
+7. Open reference release with methods, limitations, a synthetic dataset and a public workshop.
 
 ## Give feedback
 
