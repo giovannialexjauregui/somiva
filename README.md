@@ -22,7 +22,7 @@ Honest status, updated December 2026.
 | Synthetic data generator | Working, in this repo | `tools/generate_synthetic.py` |
 | Offline sleep demo: encrypted test vault, one connector, local AI in goose | Working, in this repo | [`demo/`](demo/README.md); made-up data, answered with the Wi-Fi off on December 23, 2026 |
 | Full vault, open device connectors, basic local agent | Planned | Not built yet; see the roadmap |
-| EEG adapter | Later idea | Not part of the first open release |
+| EEG adapter | Proposed | For the research year below; not part of the first open release |
 | CORE home-hub hardware | Concept | Drawings only |
 
 This repository starts with the parts that are safe to publish now: the data format, the architecture, the privacy plan, a synthetic dataset and a first offline demo.
@@ -38,7 +38,7 @@ A 25-second recording ([download the video](demo/offline-demo.mp4)). The Wi-Fi g
 - **Open, planned for this repository:** the vault, connectors for devices that use open Bluetooth health standards, file imports and a basic agent that answers simple questions offline. MIT license.
 - **Separate, not in this repository:** the Ánimo app and its device code, the finished SOMIVA home product and the wearables. These are my own products.
 
-The device connections, dashboard and offline test in the table above are work inside Ánimo. That code is not part of the open release.
+The device connections, dashboard and offline test in the table above are work inside Ánimo. That code is not part of the first open release.
 
 ## How it works
 
@@ -89,6 +89,15 @@ SOMIVA builds on a long tradition of open health and self-tracking tools rather 
 2. Connectors for open Bluetooth health standards, and file imports.
 3. A basic local agent that answers simple questions from the vault, with published test questions and scores.
 4. Outside security review, fixes, an install guide and written findings.
+
+## Proposed research year (June 2027 to May 2028)
+
+This is the plan I proposed for a research fellowship. It isn't funded or confirmed. It would build on the open release above, and no work would be paid for twice.
+
+- **Q1 (June to August 2027):** open and document device adapters, starting with devices whose terms allow it; connect them to the encrypted vault and a dashboard; privacy threat model; begin ethics and safety review.
+- **Q2 (September to November 2027):** on-device AI that explains tested statistics; one EEG headset adapter; usability and reliability tests; a first CORE / 001 alpha.
+- **Q3 (December 2027 to February 2028):** if ethics review approves, begin a 100-day feasibility pilot that runs into Q4; otherwise, tests with synthetic data and on the bench.
+- **Q4 (March to May 2028):** open reference release, methods, limitations, installation guide, synthetic dataset and a public workshop.
 
 ## Give feedback
 
