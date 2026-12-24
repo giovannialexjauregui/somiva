@@ -2,7 +2,7 @@
 
 Ask "How did I sleep last night?" and get an answer on your own computer, with the internet off.
 
-[Watch it run (25 seconds)](offline-demo.mp4)
+![goose answering with the Wi-Fi off](offline-demo.gif)
 
 This is a first demo. **All the health data in it is made up.** It is not a medical device and gives no medical advice.
 
