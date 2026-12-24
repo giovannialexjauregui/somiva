@@ -2,7 +2,7 @@
 
 **Your body. Your data. Your intelligence.**
 
-SOMIVA (Sovereign Omnimodal Modeling and Intelligence for Vital Adaptation) is an open, offline system that keeps wearable, body-composition and brain (EEG) data at home, under the owner's control. It brings data from devices that normally live in separate apps and clouds into one encrypted local store, runs transparent analysis on the person's own hardware, and only shares what the person chooses.
+This repository is the open foundation for SOMIVA (Sovereign Omnimodal Modeling and Intelligence for Vital Adaptation): an open, offline system that keeps wearable, body-composition and brain (EEG) data at home, under the owner's control. It brings data from devices that normally live in separate apps and clouds into one encrypted local store, runs transparent analysis on the person's own hardware, and only shares what the person chooses.
 
 SOMIVA is a research and technology project. **It is not a medical device, does not diagnose anything and does not replace clinicians.**
 
@@ -17,13 +17,28 @@ Honest status, updated December 2026.
 | Direct Hume Band connection (Bluetooth) | Working prototype | Built in my earlier Ánimo project, without the maker's app |
 | Direct Hume Body Pod connection | Working prototype | Weigh-ins read into the same dashboard |
 | Unified local dashboard | Working prototype | Body, activity and mood notes in one view |
-| Offline capture test + demo video | In progress | See `docs/demo-script.md` |
+| Offline capture test | Passed December 16, 2026 | Ánimo on an iPhone in airplane mode, recorded on video |
 | Common data schema | Draft, in this repo | `schema/` |
 | Synthetic data generator | Working, in this repo | `tools/generate_synthetic.py` |
-| Encrypted vault, local AI, EEG adapter | Planned | Fellowship-year work |
+| Offline sleep demo: encrypted test vault, one connector, local AI in goose | Working, in this repo | [`demo/`](demo/README.md); made-up data, answered with the Wi-Fi off on December 23, 2026 |
+| Full vault, open device connectors, basic local agent | Planned | Not built yet; see the roadmap |
+| EEG adapter | Later idea | Not part of the first open release |
 | CORE home-hub hardware | Concept | Drawings only |
 
-The Ánimo adapter code will be added here after it is cleaned up and checked for anything private. This repository starts with the parts that are safe to publish now: the data format, the architecture, the privacy plan and a synthetic dataset.
+This repository starts with the parts that are safe to publish now: the data format, the architecture, the privacy plan, a synthetic dataset and a first offline demo.
+
+## See it work offline
+
+[![goose answers: You slept for 7 hours and 10 minutes](demo/answer.png)](demo/offline-demo.mp4)
+
+[Watch the 25-second recording](demo/offline-demo.mp4). The Wi-Fi goes off, and [goose](https://github.com/aaif-goose/goose) answers "How did I sleep last night?" from an encrypted test vault, using a small AI model on the same computer. The data is made up. To run it yourself, see [`demo/README.md`](demo/README.md).
+
+## What is open and what is separate
+
+- **Open, planned for this repository:** the vault, connectors for devices that use open Bluetooth health standards, file imports and a basic agent that answers simple questions offline. MIT license.
+- **Separate, not in this repository:** the Ánimo app and its device code, the finished SOMIVA home product and the wearables. These are my own products.
+
+The device connections, dashboard and offline test in the table above are work inside Ánimo. That code is not part of the open release.
 
 ## How it works
 
@@ -68,12 +83,12 @@ This writes `examples/daily_features.csv` (one row per day, with realistic gaps)
 
 SOMIVA builds on a long tradition of open health and self-tracking tools rather than replacing them. Projects such as Gadgetbridge (using some wearables without the vendor's cloud) and OpenBCI (open EEG hardware and software) show that open, user-controlled alternatives are possible for individual devices. SOMIVA's focus is the layer above: one private, offline place that combines several kinds of body and brain data, with transparent analysis and a research method designed for a single person over time.
 
-## Roadmap (proposed fellowship year, June 2027 to May 2028)
+## Roadmap for the open release
 
-- **Q1:** open and document the existing device adapters; encrypted vault and dashboard; privacy threat model; ethics and safety review.
-- **Q2:** on-device AI that explains tested statistics; one EEG headset adapter; usability and reliability tests. CORE / 001 alpha.
-- **Q3:** if ethics review approves, begin a 100-day feasibility pilot (running into Q4); otherwise synthetic and bench evaluation.
-- **Q4:** open reference release, methods, limitations, installation guide, synthetic dataset and a public workshop.
+1. Encrypted vault and data format, tested with the synthetic data and the network off.
+2. Connectors for open Bluetooth health standards, and file imports.
+3. A basic local agent that answers simple questions from the vault, with published test questions and scores.
+4. Outside security review, fixes, an install guide and written findings.
 
 ## Give feedback
 
